@@ -17,6 +17,7 @@ from runner.utils.image_fetch import (
     normalize_mcp_image,
     normalize_mcp_image_for_anthropic,
     resolve_non_anthropic_image_cap,
+    sniff_b64_image_mime,
 )
 
 # Grace period (seconds) to wait for a shielded MCP tool call to finish
@@ -179,6 +180,12 @@ def content_blocks_to_messages(
                     omitted_image_count += 1
                     continue
                 block = ImageContent.model_validate(content_block)
+                # Bedrock 400s the whole request when the declared media type
+                # disagrees with the image magic bytes; trust the bytes over
+                # the server-declared mimeType.
+                sniffed_mime = sniff_b64_image_mime(block.data)
+                if sniffed_mime and sniffed_mime != block.mimeType:
+                    block.mimeType = sniffed_mime
                 if supports_image_tool_results:
                     data_b64, mime = normalize_mcp_image_for_anthropic(
                         block.data,

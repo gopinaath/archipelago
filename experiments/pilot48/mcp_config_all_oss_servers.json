@@ -5,8 +5,10 @@
       "command": "uv",
       "args": [
         "run",
+        "--project",
+        "/app/mcp_servers/calendar",
         "python",
-        "main.py"
+        "/app/mcp_servers/calendar/mcp_servers/calendar_server/main.py"
       ],
       "cwd": "/app/mcp_servers/calendar/mcp_servers/calendar_server",
       "env": {
@@ -19,8 +21,10 @@
       "command": "uv",
       "args": [
         "run",
+        "--project",
+        "/app/mcp_servers/chat",
         "python",
-        "main.py"
+        "/app/mcp_servers/chat/mcp_servers/chat_server/main.py"
       ],
       "cwd": "/app/mcp_servers/chat/mcp_servers/chat_server",
       "env": {
@@ -34,8 +38,10 @@
       "command": "uv",
       "args": [
         "run",
+        "--project",
+        "/app/mcp_servers/code",
         "python",
-        "main.py"
+        "/app/mcp_servers/code/mcp_servers/code_execution_server/main.py"
       ],
       "cwd": "/app/mcp_servers/code/mcp_servers/code_execution_server",
       "env": {
@@ -48,8 +54,10 @@
       "command": "uv",
       "args": [
         "run",
+        "--project",
+        "/app/mcp_servers/spreadsheets",
         "python",
-        "main.py"
+        "/app/mcp_servers/spreadsheets/mcp_servers/sheets_server/main.py"
       ],
       "cwd": "/app/mcp_servers/spreadsheets/mcp_servers/sheets_server",
       "env": {
@@ -62,8 +70,10 @@
       "command": "uv",
       "args": [
         "run",
+        "--project",
+        "/app/mcp_servers/filesystem",
         "python",
-        "main.py"
+        "/app/mcp_servers/filesystem/mcp_servers/filesystem_server/main.py"
       ],
       "cwd": "/app/mcp_servers/filesystem/mcp_servers/filesystem_server",
       "env": {
@@ -77,8 +87,10 @@
       "command": "uv",
       "args": [
         "run",
+        "--project",
+        "/app/mcp_servers/mail",
         "python",
-        "main.py"
+        "/app/mcp_servers/mail/mcp_servers/mail_server/main.py"
       ],
       "cwd": "/app/mcp_servers/mail/mcp_servers/mail_server",
       "env": {
@@ -91,8 +103,10 @@
       "command": "uv",
       "args": [
         "run",
+        "--project",
+        "/app/mcp_servers/pdfs",
         "python",
-        "main.py"
+        "/app/mcp_servers/pdfs/mcp_servers/pdf_server/main.py"
       ],
       "cwd": "/app/mcp_servers/pdfs/mcp_servers/pdf_server",
       "env": {
@@ -105,8 +119,10 @@
       "command": "uv",
       "args": [
         "run",
+        "--project",
+        "/app/mcp_servers/presentations",
         "python",
-        "main.py"
+        "/app/mcp_servers/presentations/mcp_servers/slides_server/main.py"
       ],
       "cwd": "/app/mcp_servers/presentations/mcp_servers/slides_server",
       "env": {
@@ -119,8 +135,10 @@
       "command": "uv",
       "args": [
         "run",
+        "--project",
+        "/app/mcp_servers/documents",
         "python",
-        "main.py"
+        "/app/mcp_servers/documents/mcp_servers/docs_server/main.py"
       ],
       "cwd": "/app/mcp_servers/documents/mcp_servers/docs_server",
       "env": {
@@ -133,8 +151,10 @@
       "command": "uv",
       "args": [
         "run",
+        "--project",
+        "/app/mcp_servers/edgar_sec",
         "python",
-        "main.py"
+        "/app/mcp_servers/edgar_sec/mcp_servers/edgar_sec/main.py"
       ],
       "cwd": "/app/mcp_servers/edgar_sec/mcp_servers/edgar_sec",
       "env": {
@@ -148,8 +168,10 @@
       "command": "uv",
       "args": [
         "run",
+        "--project",
+        "/app/mcp_servers/fmp",
         "python",
-        "main.py"
+        "/app/mcp_servers/fmp/mcp_servers/fmp_server/main.py"
       ],
       "cwd": "/app/mcp_servers/fmp/mcp_servers/fmp_server",
       "env": {

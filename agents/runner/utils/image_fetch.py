@@ -144,6 +144,24 @@ def _sniff_image_mime(data: bytes) -> str | None:
     return None
 
 
+def sniff_b64_image_mime(data_b64: str) -> str | None:
+    """`_sniff_image_mime` over a base64 payload, decoding only the head.
+
+    Bedrock validates image magic bytes against the declared media type and
+    rejects the whole request on mismatch (the direct Anthropic API tolerates
+    it), so callers embedding MCP tool images must trust the bytes over the
+    server-declared mimeType. 32 base64 chars decode to 24 bytes — enough for
+    every signature `_sniff_image_mime` checks.
+    """
+    head = data_b64[:32]
+    head = head[: len(head) - len(head) % 4]
+    try:
+        raw = base64.b64decode(head)
+    except Exception:
+        return None
+    return _sniff_image_mime(raw)
+
+
 async def _fetch_streaming(
     client: httpx.AsyncClient, url: str, *, max_bytes: int = MAX_IMAGE_BYTES
 ) -> tuple[bytes, str | None]:
