@@ -1,0 +1,4 @@
+{
+  "llm_judge_model": "bedrock/us.anthropic.claude-haiku-4-5-20251001-v1:0",
+  "llm_judge_extra_args": null
+}

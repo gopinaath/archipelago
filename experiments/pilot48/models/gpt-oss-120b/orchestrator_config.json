@@ -1,0 +1,8 @@
+{
+  "model": "bedrock/openai.gpt-oss-120b-1:0",
+  "extra_args": {
+    "temperature": 0.7,
+    "max_tokens": 32000,
+    "reasoning_effort": "high"
+  }
+}
